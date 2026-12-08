@@ -76,6 +76,16 @@ lspconfig('gopls', {
     capabilities = capabilities
 })
 vim.lsp.enable('gopls')
+lspconfig('ocamllsp', {
+    on_attach = custom_attach,
+    capabilities = capabilities
+})
+vim.lsp.enable('ocamllsp');
+lspconfig('zls', {
+    on_attach = custom_attach,
+    capabilities = capabilities
+})
+vim.lsp.enable('zls')
 lspconfig('nixd', { on_attach = custom_attach, capabilities = capabilities })
 vim.lsp.enable('nixd')
 require('archaengel.lsp.luaconfig')

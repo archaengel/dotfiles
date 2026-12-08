@@ -64,7 +64,9 @@
 
 (global-display-line-numbers-mode)
 (setq display-line-numbers-type 'relative)
-(setq truncate-lines 1)
+(setq
+ truncate-lines 1
+ truncate-partial-width-windows -1)
 (setq auto-save-default nil)
 (auto-save-mode -1)
 (menu-bar-mode 0)
@@ -74,4 +76,3 @@
 
 (require 'doom-themes)
 (load-theme 'doom-one t)
-

@@ -74,6 +74,7 @@ let
           fzf
           lua-language-server
           eslint_d
+          zls
           prettierd
           python3Packages.jedi-language-server
           vscode-langservers-extracted
@@ -119,15 +120,16 @@ let
           vimPlugins.markdown-preview-nvim
           vimPlugins.galaxyline-nvim
           vimPlugins.gitsigns-nvim
-          neovimPlugins.gh-nvim
+          vimPlugins.gh-nvim
+          vimPlugins.lean-nvim
 
           vimPlugins.tokyonight-nvim
-          neovimPlugins.nerdcommenter
+          vimPlugins.nerdcommenter
 
           vimPlugins.harpoon
           vimPlugins.nvim-autopairs
 
-          neovimPlugins.nvim-navic
+          vimPlugins.nvim-navic
 
           vimPlugins.rest-nvim
           vimPlugins.cornelis
@@ -157,7 +159,7 @@ let
         debug = with pkgs; [
           vimPlugins.nvim-dap
           vimPlugins.nvim-dap-ui
-          neovimPlugins.nvim-dap-vscode-js
+          vimPlugins.nvim-dap-vscode-js
           vimPlugins.nvim-dap-go
         ];
       };

@@ -10,6 +10,7 @@
   prettier,
   symlinkJoin,
   typescript-language-server,
+  rust-analyzer,
   zls,
 }:
 let
@@ -20,6 +21,7 @@ let
     prettier
     eslint_d
     zls
+    rust-analyzer
   ];
   emacsUnwrapped = (emacsPackagesFor emacs-pgtk).emacsWithPackages (
     epkgs: with epkgs; [
@@ -28,11 +30,14 @@ let
       treesit-grammars.with-all-grammars
       evil
       nix-mode
+      rust-mode
       doom-themes
       no-littering
       markdown-ts-mode
       zig-ts-mode
       uxntal-mode
+      hledger-mode
+      csv-mode
       exwm
     ]
   );

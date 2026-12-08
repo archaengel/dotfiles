@@ -32,6 +32,18 @@ local go = {
     lintFormats = { "%f:%l:%c: %m" }
 }
 
+local zig = {
+    formatCommand = "zig fmt --stdin",
+    formatStdin = true,
+    lintCommand = "zlint --no-summary --format gh ${INPUT}",
+    lintFormats = { "::%trror file=%f,line=%l,col=%c,title=%m", "::%tarning file=%f,line=%l,col=%c,title=%m" }
+}
+
+local ocaml = {
+    formatCommand = "ocamlformat --name ${INPUT} -",
+    formatStdin = true,
+}
+
 local languages = {
     typescript = { prettier },
     typescriptreact = { prettier },
@@ -41,7 +53,9 @@ local languages = {
     python = { mypy, ruff },
     nix = { nixfmt },
     haskell = { ormolu },
-    go = { go }
+    go = { go },
+    zig = { zig, zig },
+    ocaml = { ocaml }
 }
 
 vim.lsp.config('efm', {
